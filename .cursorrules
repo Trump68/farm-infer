@@ -1,0 +1,7 @@
+# Stylograph project intelligence
+
+- Sibling of TypoExtract at `../TypoExtract`; this repo is inference-only.
+- Compatible with TypoExtract stylograph checkpoints (`best.pt` / HF `ros42/stylograph`).
+- Prefer DPI 150 page renders; stride is always 4 for current weights.
+- Do not pull training/synthetic/viewer code back into this repo without explicit request.
+- Env prefix is `STYLOGRAPH_*` (not `TYPOEXTRACT_*`).

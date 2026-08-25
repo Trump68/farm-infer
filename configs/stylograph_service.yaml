@@ -1,0 +1,26 @@
+# Stylograph inference service configuration
+#
+# Weights are not stored in git. On first start they are downloaded from Hugging Face
+# into model.checkpoint when the local file is missing.
+#   https://huggingface.co/ros42/stylograph
+
+service:
+  host: 0.0.0.0
+  port: 8090
+  reload: false
+
+model:
+  checkpoint: checkpoints/best.pt
+  hf_repo: ros42/stylograph
+  hf_filename: pytorch_model.pt
+  device: cuda
+
+queue:
+  max_size: 100
+
+size_mapping:
+  0.3: 10
+  0.4: 11
+  0.5: 12
+  0.6: 13
+  0.7: 14

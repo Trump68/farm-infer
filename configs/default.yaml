@@ -1,0 +1,16 @@
+# Fallback model config when a checkpoint does not embed its own config.
+
+model:
+  in_channels: 3
+  out_channels: 5
+  base_channels: 64
+  depth: 4
+  downsample_factor: 4
+  separate_size_head: true
+
+size_mapping:
+  0.3: 10
+  0.4: 11
+  0.5: 12
+  0.6: 13
+  0.7: 14

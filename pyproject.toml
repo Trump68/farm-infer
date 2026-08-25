@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stylograph"
+version = "0.1.0"
+description = "Stylograph U-Net inference: typography style maps from document page images"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+dependencies = [
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "numpy>=1.26",
+    "opencv-python-headless>=4.9",
+    "pyyaml>=6.0",
+    "pillow>=10.2",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.27",
+    "prometheus-client>=0.20",
+    "python-multipart>=0.0.9",
+    "huggingface_hub>=0.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+stylograph-predict = "stylograph.cli.predict:main"
+stylograph-serve = "stylograph.cli.serve:main"
+stylograph-fetch-weights = "stylograph.cli.fetch_weights:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

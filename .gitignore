@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Model weights (download from Hugging Face)
+checkpoints/**
+!checkpoints/.gitkeep
+!checkpoints/README.md
+*.pt
+*.pth
+*.safetensors
+
+*.log
+docker/.env
