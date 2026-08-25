@@ -2,7 +2,7 @@
 
 Standalone **inference-only** package for the Stylograph U-Net (typography style maps from document page images).
 
-Extracted from TypoExtract; excludes training, synthetic data generation, viewer, contextograph, and size-class models.
+Extracted from TypoExtract ([stylograph_train](https://git.nic.etu/farmadoc/ai-prototypes/stylograph_train)); excludes training, synthetic data generation, viewer, contextograph, and size-class models.
 
 ## Goals
 

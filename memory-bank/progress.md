@@ -11,5 +11,5 @@
 ## Remaining
 
 - [ ] Install package and run pytest
-- [ ] Obtain checkpoint (HF or copy from TypoExtract)
+- [ ] Obtain checkpoint (HF or copy from stylograph_train)
 - [ ] End-to-end smoke on a real page image

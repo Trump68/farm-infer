@@ -1,6 +1,6 @@
 # Stylograph
 
-Минимальный проект **только для инференса** модели Стилограф (U-Net), выделенный из [TypoExtract](../TypoExtract).
+Минимальный проект **только для инференса** модели Стилограф (U-Net), выделенный из [TypoExtract](https://git.nic.etu/farmadoc/ai-prototypes/stylograph_train) (`stylograph_train`).
 
 По изображению страницы документа строит карту стиля (каналы F / B / I / U / Size) и агрегирует стили по bbox → коды вида `T12-B`, `T14-IU`.
 
@@ -14,7 +14,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -e ".[dev]"
 
-# Веса (Hugging Face ros42/stylograph) или скопируйте из TypoExtract/checkpoints/best.pt
+# Веса (Hugging Face ros42/stylograph) или скопируйте из stylograph_train/checkpoints/best.pt
 stylograph-fetch-weights
 
 # CLI
@@ -75,4 +75,6 @@ checkpoints/           # best.pt (не в git)
 
 ## Связь с TypoExtract
 
-Этот репозиторий — срез инференса Стилографа. Обучение и остальные модели остаются в TypoExtract.
+Этот репозиторий — срез инференса Стилографа. Обучение и остальные модели остаются в TypoExtract:
+
+**https://git.nic.etu/farmadoc/ai-prototypes/stylograph_train**
